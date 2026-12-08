@@ -5,9 +5,9 @@ A production-ready daily research loop for a Solana desk: named data sources
 Telegram alerting with dedup, and a fail-loud policy for missing data — all in
 one 574-character formula that a research desk can run with minimal rework.
 
-[![make.fun](https://make.fun/badges/competition/u-cukimbekk-the-daily-solana-research-formula-6210d10f.svg)](https://make.fun/c/u-cukimbekk-the-daily-solana-research-formula-6210d10f)
-[![make.fun](https://make.fun/badges/entry/u-cukimbekk-the-daily-solana-research-formula-6210d10f.svg)](https://make.fun/c/u-cukimbekk-the-daily-solana-research-formula-6210d10f)
-[![make.fun](https://make.fun/badges/build/passing.svg)](https://make.fun/c/u-cukimbekk-the-daily-solana-research-formula-6210d10f)
+[![make.fun](https://make.fun/badge/u-cukimbekk-the-daily-solana-research-formula-6210d10f.svg)](https://make.fun/c/u-cukimbekk-the-daily-solana-research-formula-6210d10f)
+[![rank](https://make.fun/badge/u-cukimbekk-the-daily-solana-research-formula-6210d10f/oxrhein/u-cukimbekk-the-daily-solana-research-formula-6210d10f/rank.svg)](https://make.fun/c/u-cukimbekk-the-daily-solana-research-formula-6210d10f)
+[![reward](https://make.fun/badge/u-cukimbekk-the-daily-solana-research-formula-6210d10f/oxrhein/u-cukimbekk-the-daily-solana-research-formula-6210d10f/reward.svg)](https://make.fun/c/u-cukimbekk-the-daily-solana-research-formula-6210d10f)
 
 ## Run
 
